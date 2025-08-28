@@ -1,0 +1,24 @@
+import random
+
+number = random.randint(1, 100)
+if number % 2 == 0:
+    print("Số", number, "là số chẵn")
+else:
+    print("Số", number, "là số lẻ")
+
+if number > 50:
+    print("Số", number, "lớn hơn 50")
+else:
+    print("Số", number, "nhỏ hơn hoặc bằng 50") 
+
+for i in range(number):
+    print("Lần lặp thứ", i+1)
+
+if number < 10:
+    print("Số", number, "nhỏ hơn 10")
+elif number < 20:
+    print("Số", number, "nhỏ hơn 20")
+elif number < 30:
+    print("Số", number, "nhỏ hơn 30")
+else:
+    print("Số", number, "lớn hơn hoặc bằng 30")
